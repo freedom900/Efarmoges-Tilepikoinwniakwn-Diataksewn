@@ -1,4 +1,4 @@
-# Efarmoges-Tilepikoinwniakwn-Diataksewn
+# Applications of Telecommunication Devices
 
 This repository is created for the Applied Telecommunication Systems course in Aristotle University of Thessaloniki. The project was developed by a team of four students.
 
